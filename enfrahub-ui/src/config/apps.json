@@ -2,7 +2,7 @@
     {
         "id": "etms",
         "title": "eTMs",
-        "subtitle": "Track project-based work hours and log time spent on tasks.",
+        "subtitle": "Timesheet and project management. Used for logging timesheets, tracking projecr milestones, managing training, and monitoring resource utilization.",
         "icon": "ClockCircleOutlined",
         "category": "pmo",
         "url": "https://apps.powerapps.com/play/e/default-db992bae-4cb3-4086-8c91-55255b0c39fe/a/2bb707a7-140b-404c-9d43-dca4802c4368?source=teamsopenwebsite&screenColor=RGBA(0%2C176%2C240%2C1)&hint=a15486c0-134b-473e-8a01-e6310949367b&tenantId=db992bae-4cb3-4086-8c91-55255b0c39fe#",
@@ -11,8 +11,8 @@
     {
         "id": "efins",
         "title": "eFINs",
-        "subtitle": "Submit and track finance claims.",
-        "icon": "DollarOutlined",
+        "subtitle": "Claims and reimbursement management. Used for submitting medical, travel and expense claims.",
+        "icon": "WalletOutlined",
         "category": "finance",
         "url": "https://apps.powerapps.com/play/e/default-db992bae-4cb3-4086-8c91-55255b0c39fe/a/f24906b3-57af-4c73-8408-b444a86d0d27?source=teamsopenwebsite&screenColor=RGBA(0%2C176%2C240%2C1)&hint=95eb21c6-3a09-4f57-9725-a4810f6e1770&tenantId=db992bae-4cb3-4086-8c91-55255b0c39fe",
         "isActive": true
@@ -20,17 +20,26 @@
     {
         "id": "epccss",
         "title": "ePCCSs",
-        "subtitle": "Access employee info, request exams, employment verification, and replacement leave.",
-        "icon": "IdcardOutlined",
+        "subtitle": "Employee management system. Covers onboarding, leave requests, exam requests, event requests, employee updates, and staff requisition.",
+        "icon": "TeamOutlined",
         "category": "pccs",
         "url": "https://apps.powerapps.com/play/e/default-db992bae-4cb3-4086-8c91-55255b0c39fe/a/a1915443-c02c-4053-95de-f29e7c34060e?source=teamsopenwebsite&screenColor=RGBA(0%2C176%2C240%2C1)&tenantId=db992bae-4cb3-4086-8c91-55255b0c39fe",
         "isActive": true
     },
     {
+        "id": "elegals",
+        "title": "eLEGALs",
+        "subtitle": "Legal and compliance management. Handles legal documentation, contracts, and compliance-related processes.",
+        "icon": "SafetyOutlined",
+        "category": "compliance",
+        "url": "https://apps.powerapps.com/play/e/default-db992bae-4cb3-4086-8c91-55255b0c39fe/a/0077d138-b723-441d-a324-34ed8f99ba73?source=teamsopenwebsite&screenColor=RGBA(0%2C176%2C240%2C1)&hint=9f9a9156-f64c-4780-b456-c729457bada5&tenantId=db992bae-4cb3-4086-8c91-55255b0c39fe",
+        "isActive": true
+    },
+    {
         "id": "eims",
         "title": "eIMs",
-        "subtitle": "Submit IT service requests, track asset loans, and manage feedback.",
-        "icon": "FileProtectOutlined",
+        "subtitle": "IT asset and equipment management. Manage laptops, monitors, tablets, hardware, and loan equipment requests.",
+        "icon": "LaptopOutlined",
         "category": "ttg",
         "url": "https://apps.powerapps.com/play/e/default-db992bae-4cb3-4086-8c91-55255b0c39fe/a/cc3ec6dc-1bf4-41d5-924e-60109bf337bf?source=teamsopenwebsite&screenColor=RGBA(0%2C176%2C240%2C1)&tenantId=db992bae-4cb3-4086-8c91-55255b0c39fe#",
         "isActive": true
@@ -38,10 +47,28 @@
     {
         "id": "eirfs",
         "title": "eIRFs",
-        "subtitle": "Submit purchase requests, track budget approvals, and view procurement history.",
+        "subtitle": "Procument management system. Handles purchase requests (PR), purchase orders (PO), budget requests, and supplier purchasing.",
         "icon": "ShoppingCartOutlined",
         "category": "procurement",
         "url": "https://apps.powerapps.com/play/e/default-db992bae-4cb3-4086-8c91-55255b0c39fe/a/8c921d0c-f1f6-4cca-bd9a-08f498b5163e?source=teamsopenwebsite&screenColor=RGBA(0%2C176%2C240%2C1)&hint=fb2037d7-201c-418a-8d30-fd6ee31a3068&tenantId=db992bae-4cb3-4086-8c91-55255b0c39fe",
+        "isActive": true
+    },
+    {
+        "id": "spm",
+        "title": "Staff Performance Management (SPM)",
+        "subtitle": "Staff performance management. Tracks employee KPIs, performance reviews, and appraisals.",
+        "icon": "BarChartOutlined",
+        "category": "pccs",
+        "url": "https://apps.powerapps.com/play/e/default-db992bae-4cb3-4086-8c91-55255b0c39fe/a/0204681a-50fa-4b0c-aaa9-a8f9c9b2f8e7?source=teamsopenwebsite&screenColor=RGBA(0%2C176%2C240%2C1)&hint=6ce0a9d7-7af1-48e5-9829-31af4ef244d8&tenantId=db992bae-4cb3-4086-8c91-55255b0c39fe",
+        "isActive": true
+    },
+    {
+        "id": "name-card",
+        "title": "Business Name Card",
+        "subtitle": "Digital business card application.Allow employees to view their own business name card and search for colleagues' name cards within Enfrasys.",
+        "icon": "IdcardOutlined",
+        "category": "pccs",
+        "url": "https://apps.powerapps.com/play/e/default-db992bae-4cb3-4086-8c91-55255b0c39fe/a/21a23b6a-781d-40c3-b0d4-a2f11bf895d4?source=teamsopenwebsite&screenColor=RGBA(0%2C176%2C240%2C1)&hint=6777611c-137b-4be3-8e05-4031b0e1034b&tenantId=db992bae-4cb3-4086-8c91-55255b0c39fe",
         "isActive": true
     },
     {
@@ -77,16 +104,7 @@
         "subtitle": "View the latest Enfrasys organizational structure and reporting lines.",
         "icon": "ApartmentOutlined",
         "category": "pccs",
-        "url": "https://enfrasysconsulting.sharepoint.com/sites/Enfrasys-Family/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FEnfrasys%2DFamily%2FShared%20Documents%2FPeople%2C%20Culture%20and%20Corporate%20Services%2FEnfrasys%20Operations%20Chart%5F08062026%2Epdf&parent=%2Fsites%2FEnfrasys%2DFamily%2FShared%20Documents%2FPeople%2C%20Culture%20and%20Corporate%20Services",
-        "isActive": true
-    },
-    {
-        "id": "name-card",
-        "title": "Business Name Card",
-        "subtitle": "View your business card and search for colleagues' business card as well.",
-        "icon": "IdcardOutlined",
-        "category": "pccs",
-        "url": "https://apps.powerapps.com/play/e/default-db992bae-4cb3-4086-8c91-55255b0c39fe/a/21a23b6a-781d-40c3-b0d4-a2f11bf895d4?source=teamsopenwebsite&screenColor=RGBA(0%2C176%2C240%2C1)&hint=6777611c-137b-4be3-8e05-4031b0e1034b&tenantId=db992bae-4cb3-4086-8c91-55255b0c39fe",
+        "url": "https://enfrasysconsulting.sharepoint.com/:b:/r/sites/Enfrasys-Family/Shared%20Documents/Forms/AllItems.aspx?id=%2Fsites%2FEnfrasys%2DFamily%2FShared%20Documents%2FPeople%2C%20Culture%20and%20Corporate%20Services%2FEnfrasys%20Operations%20Chart%5F20261214%2Epdf&parent=%2Fsites%2FEnfrasys%2DFamily%2FShared%20Documents%2FPeople%2C%20Culture%20and%20Corporate%20Services&p=true&share=cQrCFIH7ImbJQYfWXc9QYxBkEgUD5T1n6LySxco3%5FHQlh2HQSA",
         "isActive": true
     }
 ]
